@@ -1,5 +1,3 @@
-## Use Unity3d together with ROS
-
 ### Setup the rossharp rosconnector
 
 Install the Unity3d ROS plugin from the asset store by copying the ROSSharp folder to the assets. Link provided below:
